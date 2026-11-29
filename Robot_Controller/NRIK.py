@@ -17,7 +17,7 @@ class NRIK:
 
     # Inverse Kinematics for Position and Pose
     def solveIK_full_arm(self, endPos, endRot):
-
+        
        
     # Inverse Kinematics for Position Only
     def solveIK_3dof(self, endPos):

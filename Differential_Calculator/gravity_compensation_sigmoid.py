@@ -52,15 +52,15 @@ PLOT_DIRECTORY = Path(__file__).resolve().parent / "pd_tuning_results"
 
 
 
-mass = 0.8 # kg
-d_roll = np.pi/2 # desired roll in radian
-d_pitch = np.pi/2 # desired pitch in radian
-length = 6.25 * 0.0254 # m
-Kp5 = 2.15
-Kd5 = 0.195
+mass = 1.5 # kg
+d_roll = np.pi/4 # desired roll in radian
+d_pitch = np.pi/6 # desired pitch in radian
+length = 7 * 0.0254 # m
+Kp5 = 2.2
+Kd5 = 0.22
 Kp6 = 2
-Kd6 = 0.195
-ramp_time = 0.5  # Seconds to ramp from zero to the final target; 0 sends the target immediately.
+Kd6 = 0.215
+ramp_time = 0.3  # Seconds to ramp from zero to the final target; 0 sends the target immediately.
 
 
 
@@ -346,7 +346,7 @@ def print_final_errors(samples):
     ):
         desired = math.degrees(final_sample[desired_key])
         measured = math.degrees(final_sample[measured_key])
-        error = desired - measured
+        error = measured - desired
         print(f"{label:<8}{desired:>16.3f}{measured:>17.3f}{error:>+15.3f}")
 
 
